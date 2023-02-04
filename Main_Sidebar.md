@@ -1,5 +1,3 @@
 - English
-    - [[Commands]]
-        - [[test]]
-    - [[Permissions]]
-    - [[Change languages]]
+    - [[Basic Usage]]
+    - [[Configs]]
