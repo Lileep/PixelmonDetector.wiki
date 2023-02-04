@@ -1,0 +1,1 @@
+**Note: As Forge removed in-game config editing funtions in recent versions, it's highly recommend to edit the config before starting the game due to the special usage of configs in this mod. I'll gradually support dynamic config editing via mods like [Config Menus for Forge](https://www.curseforge.com/minecraft/mc-mods/config-menus-forge).**
