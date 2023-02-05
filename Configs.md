@@ -7,7 +7,7 @@ Following are configs that need special instructions. Other configs are as their
 
 Whether to allow right click to expose Pokemon details(ivs, nature, ability) like how Ras's lens do when players' hands are empty.
 
-This config is a bit harmful to servers since it performs like a free Ras's len, so its default value is `false`. If a server does not have Pixelmon Detector installed, no players will be able to use this function, even if their client has this mod and this config is set to `true`.
+This config is a bit harmful to servers since it performs like a free Ras's len, so its default value is `false`. If a server does not have Pixelmon Detector installed, no players will be able to use this function, even if their client has this mod and the config is set to `true`.
 
 **If you're a server owner, set to `true` at your own risk!**
 
