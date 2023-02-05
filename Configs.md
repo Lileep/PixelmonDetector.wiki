@@ -2,7 +2,8 @@
 
 
 # General
-* allowDetector
+## * allowDetector
+
 Whether to allow Pixelmon Detector
 	#Whether to allow right click to show Pokemon details like how Ras's lens do when hands are empty
 	allowRightClickInfo = false
