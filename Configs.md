@@ -9,7 +9,7 @@ Whether to allow right click to expose Pokemon details(ivs, nature, ability) lik
 
 This config is a bit harmful to servers since it performs like a free Ras's len, so its default value is `false`. If a server does not have Pixelmon Detector installed, no players will be able to use this function, even if their client has this mod and the config is set to `true`.
 
-**set to `true` at your own risk! 
+**If you're a server owner, set to `true` at your own risk! **
 
 [markers]
 	#The scale of markers' font size
