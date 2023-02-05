@@ -11,67 +11,9 @@ This config is a bit harmful to servers since it performs like a free Ras's len,
 
 **If you're a server owner, set to `true` at your own risk!**
 
-[markers]
-	#The scale of markers' font size
-	#Range: 1.0 ~ 5.0
-	markerFontScale = 2.0
-	#Whether to draw markers
-	drawMarkersInWorld = true
-	#Whether to draw the name and description of markers
-	drawMarkersNameInWorld = true
-	#No comment
-	drawBossMarkers = true
-	#No comment
-	drawShinyMarkers = true
-	#No comment
-	drawSearchedMarkers = true
-	#No comment
-	drawSpecialMarkers = true
-	#No comment
-	drawPlayerPokemonMarkers = false
-	#No comment
-	drawNPCMarkers = false
-	#No comment
-	drawWormholeMarkers = true
-	#No comment
-	drawDenMarkers = true
-	#No comment
-	drawLootMarkers = true
-	#No comment
-	drawPokestopMarkers = true
-	#No comment
-	drawShrineMarkers = true
-	#No comment
-	drawZygardeCellsMarkers = true
+# Searching
+## formFilter `(list)`
 
-[lines]
-	#No comment
-	drawMarkersInWorld = true
-	#No comment
-	drawBossMarkers = true
-	#No comment
-	drawShinyLines = true
-	#No comment
-	drawSearchedLines = true
-	#No comment
-	drawSpecialLines = true
-	#No comment
-	drawPlayerPokemonLines = false
-	#No comment
-	drawNPCLines = false
-	#No comment
-	drawWormholeLines = false
-	#Whether to draw lines for dens. Note that lines still won't be drawn unless there's a pokemon inside the den
-	drawDenLines = true
-	#No comment
-	drawLootLines = false
-	#No comment
-	drawPokestopLines = false
-	#No comment
-	drawShrineLines = false
-	#No comment
-	drawZygardeCellsLines = true
+Forms in this list can be selected as searching filters in the searching screen, use commas to separate. I added the most commonly used forms into this config. Drowned world always spawns Drowned pokemons, so I didn't add it to the list.
 
-[searching]
-	#Listed forms can be selected as searching filters in the searching screen. Feel free to add your custom palettes
-	formFilter = ["alter", "strike", "ashen", "spirit", "pink", "valentine", "valencian", "summer", "christmas", "creator"]
+You can add your custom palettes if you have created some via datapacks.
