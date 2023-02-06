@@ -1,4 +1,4 @@
-[[Home]]
+- [[Home]]
 - English
     - [[Basic Usage]]
     - [[Configs]]
