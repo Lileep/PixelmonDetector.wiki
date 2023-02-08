@@ -2,6 +2,8 @@
 
 This mod is able to show lines and markers(include name, extra essential infos and some descriptions) 
 
+In particular, lines of dens won't be drawn even when its corresponding config is set to `true`, unless there're pokemons in dens.
+
 # Searching
 
 If you would like to search specific pokemons, you can press `\` button(by default) to open the searching GUI. It works regardless of the character case.
