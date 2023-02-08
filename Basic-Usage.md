@@ -26,4 +26,4 @@ Use the separator `,` to separate multiple pokemon names while searching. Additi
 
 # Master switch
 
-By default, `,` button can temporarily disable/enable all functions in this mod except showing info after right-clicking. The results of the triggered action won't be saved, thus you may need to press it every time you join the game if you don't want the lines and markers to block your view.
+By default, `,` button can temporarily disable/enable all functions in this mod except showing info after right-clicking. The result of the triggered action won't be saved, thus you may need to press it every time you join the game if you don't want the lines and markers to block your view.
