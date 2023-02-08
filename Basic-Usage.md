@@ -1,6 +1,6 @@
 # Showing lines & marks
 
-This mod is able to show markers(include name, extra essential infos and some descriptions) of certain entities like pokemons and pokeloots, then draw lines between those entities and players' view.
+This mod is able to show markers(include names, extra essential infos and some descriptions, with a beacon beam) of certain entities like pokemons and pokeloots, then draw lines between those entities and players' view.
 
 In particular, lines of dens won't be drawn even when its corresponding config is set to `true`, unless there're pokemons in dens.
 
