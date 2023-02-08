@@ -20,7 +20,7 @@ Additionally, there're 4 filters that can search pokemons conditionally. The usa
 
 * Separators
 
-You can use the separator `,` to separate those pokemon names while searching. Additionally, I've added `;` and separators in other languages like `、`,`，`,`；` for non-native English speakers.
+Use the separator `,` to separate multiple pokemon names while searching. Additionally, I've added `;` and separators in other languages like `、`,`，`,`；` for non-native English speakers.
 
 # Master switch
 
