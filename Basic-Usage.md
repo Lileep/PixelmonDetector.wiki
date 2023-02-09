@@ -12,6 +12,8 @@ If you would like to search specific pokemons, you can press `\` button(by defau
 
 ![img2.1](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.1_searching%20GUI.png)
 
+![img2.2](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.2_searching%20filters%20applied.png)
+
 * Localized searching
 
 When you're going to search a pokemon, you can enter either its English name or its localized name.
@@ -23,8 +25,6 @@ e.g., Lileep in French is Lilia, so if your in-game language is French, you can 
 The searching system supports simple fuzzy searching. You can write the first 2 characters of the pokemon name you would like to search no matter the chars are in your language or in English.
 
 Additionally, there're 4 filters that can search pokemons conditionally. The usage is exactly what it looks like.
-
-![img2.2](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.2_searching%20filters%20applied.png)
 
 * Separators
 
