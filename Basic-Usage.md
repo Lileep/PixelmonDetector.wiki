@@ -2,11 +2,15 @@
 
 This mod is able to show markers(include names, extra essential infos and some descriptions, with a beacon beam) of certain entities like pokemons and pokeloots, then draw lines between those entities and players' view.
 
+![img1.1](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/1.1_pixelmon%20detector.png)
+
 In particular, lines of dens won't be drawn even when its corresponding config is set to `true`, unless there're pokemons in dens.
 
 # Searching
 
 If you would like to search specific pokemons, you can press `\` button(by default) to open the searching GUI. It works regardless of the character case.
+
+![img2.1](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.1_searching%20GUI.png)
 
 * Localized searching
 
@@ -20,10 +24,18 @@ The searching system supports simple fuzzy searching. You can write the first 2 
 
 Additionally, there're 4 filters that can search pokemons conditionally. The usage is exactly what it looks like.
 
+![img2.2](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.2_searching%20filters%20applied.png)
+
 * Separators
 
 Use the separator `,` to separate multiple pokemon names while searching. Additionally, I've added `;` and separators in other languages like `、`,`，`,`；` for non-native English speakers.
 
+![img2.3](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.3_multiple%20keywords%20searching.png)
+
+![img2.4](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.4_multiple%20keywords%20searching%20applied.png)
+
 # Master switch
 
 By default, `,` button can temporarily disable/enable all functions in this mod except showing info after right-clicking. The result of the triggered action won't be saved, thus you may need to press it every time you join the game if you don't want the lines and markers to block your view.
+
+![img3.1](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/3.1_pixelmon%20detector(disabled).png)
