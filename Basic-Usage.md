@@ -42,6 +42,6 @@ By default, `,` button can temporarily disable/enable all functions in this mod 
 
 # Showing info after right-clicking
 
-When you right-click a pokemon with nothing in your hands, the info(such as ivs, natures and abilities) of the pokemon would be exposed like how Ras's lens do.
+When you right-click a pokemon with nothing in your hands, the info(such as ivs, natures and abilities) of the pokemon would be exposed, just like how Ras's lens do.
 
 Although this function can be freely used in client, you can't use it in any server unless that server also has Pixelmon Detector installed and the corresponding config is set to `true`.
