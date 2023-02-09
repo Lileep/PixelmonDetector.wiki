@@ -39,3 +39,9 @@ Use the separator `,` to separate multiple pokemon names while searching. Additi
 By default, `,` button can temporarily disable/enable all functions in this mod except showing info after right-clicking. The result of the triggered action won't be saved, thus you may need to press it every time you join the game if you don't want the lines and markers to block your view.
 
 ![img3.1](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/3.1_pixelmon%20detector(disabled).png)
+
+# Showing info after right-clicking
+
+When you right-click a pokemon with nothing in your hands, the info(such as ivs, natures and abilities) of the pokemon would be exposed like how Ras's lens do.
+
+Although this function can be freely used in client, you can't use it in any server unless that server also has Pixelmon Detector installed and the corresponding config is set to `true`.
