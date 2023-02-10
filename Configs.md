@@ -11,7 +11,7 @@ This config is a bit harmful to servers since it performs like a free Ras's len,
 * If a server does not have Pixelmon Detector installed, no players will be able to use this function, even if their client has this mod and the config is set to `true`.
 * But if a server has this mod installed and the config is set to `true`, all players can freely use this function no matter they have Pixelmon Detector installed or not.
 
-**If you're a server owner, set to `true` at your own risk!**
+**If you're a server owner, think twice before setting this to `true`!**
 
 # Searching
 ## formFilter `(list)`
