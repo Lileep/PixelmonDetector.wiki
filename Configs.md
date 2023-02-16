@@ -16,7 +16,7 @@ This config is a bit harmful to servers since it performs like a free Ras's len,
 # Searching
 ## formFilter `(list)`
 
-Forms in this list can be selected as searching filters in the searching screen, using commas to separate. I added the most commonly used forms into this config.
+Forms in this list can be selected as searching filters in the searching screen, using commas to separate. I added the most commonly used forms to this config.
 * Drowned world always spawns Drowned pokemons, so I didn't add Drowned form to the list.
 * Other forms are not very common, so I didn't add them, too.
 
