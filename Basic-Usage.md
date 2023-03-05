@@ -34,6 +34,14 @@ Use the separator `,` to separate multiple pokemon names while searching. Additi
 
 ![img2.4](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.4_multiple%20keywords%20searching%20applied.png)
 
+* Filter modes
+
+Filters can be applied in 2 modes: AND mode, OR mode.
+
+**AND mode** means that if all conditions in filters are satisfied, the searching result will be shown.
+
+**OR mode** means that if any condition in the filter is satisfied, the searching result will be shown.
+
 # Master switch
 
 By default, `,` button can temporarily disable/enable all functions in this mod except showing info after right-clicking. The result of the triggered action won't be saved, thus you may need to press it every time you join the game if you don't want the lines and markers to block your view.
