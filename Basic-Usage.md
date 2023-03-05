@@ -18,7 +18,7 @@ If you would like to search specific pokemons, you can press `\` button(by defau
 
 When you're going to search a pokemon, you can enter either its English name or its localized name.
 
-e.g., Lileep in French is Lilia, so if your in-game language is French, you can write either lileep or lilia to search it.
+e.g., Lileep in French is Lilia, so if your in-game language is French, you can write either lileep or lilia to search it. But you can't use languages other than English and your selected language, e.g. if your in-game language is French and you write Lileep's Japanese name リリーラ in the search bar, it won't work.
 
 * Fuzzy searching
 
