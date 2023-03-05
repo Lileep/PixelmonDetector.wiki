@@ -36,11 +36,11 @@ Use the separator `,` to separate multiple pokemon names while searching. Additi
 
 * Filter modes
 
-Filters can be applied in 2 modes: AND mode, OR mode.
+Filters can be switched in two modes using the button below the search bar: AND mode, OR mode
 
 **AND mode** means that if all conditions in filters are satisfied, the searching result will be shown.
 
-**OR mode** means that if any condition in the filter is satisfied, the searching result will be shown.
+**OR mode** means that if any condition in the filter is satisfied, the searching result will be shown. It's the default mode.
 
 # Master switch
 
