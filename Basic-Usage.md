@@ -22,7 +22,7 @@ e.g., Lileep in French is Lilia, so if your in-game language is French, you can 
 
 * Fuzzy searching
 
-The searching system supports simple fuzzy searching. You can write the first 2 characters of the pokemon name you would like to search no matter the chars are in your language or in English.
+The searching system supports simple fuzzy searching. You can write the first 2 characters of the pokemon name you would like to search no matter the chars are in your language or in English. Note: Strings with length less than 2 will be considered as illegal input.
 
 Additionally, there're 4 filters that can search pokemons conditionally. The usage is exactly what it looks like.
 
