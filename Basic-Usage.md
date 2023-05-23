@@ -8,7 +8,7 @@ In particular, lines of dens won't be drawn even when its corresponding config i
 
 # Searching
 
-If you would like to search specific pokemons, you can press `\` button(by default) to open the searching GUI. It works regardless of the character case.
+If you would like to search specific pokemons, you can press `\` button(by default) to open the searching GUI. This searching function works regardless of the character case.
 
 ![img2.1](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.1_searching%20GUI.png)
 
@@ -22,9 +22,17 @@ e.g., Lileep in French is Lilia, so if your in-game language is French, you can 
 
 * Fuzzy searching
 
-The searching system supports simple fuzzy searching. You can write the first 2 characters of the pokemon name you would like to search no matter the chars are in your language or in English. Note: Strings with length less than 2 will be considered as illegal input.
+The searching system supports simple fuzzy searching. Now you can write any characters in the name of the pokemon that you would like to search, no matter if those chars are in your language or English.
 
-Additionally, there're 4 filters that can search pokemons conditionally. The usage is exactly what it looks like.
+* Searching parameters
+
+In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes.
+
+> growth: 
+> form/palette:
+> 
+
+In old versions, there're 4 filters that can search pokemons conditionally. The usage is exactly what it looks like.
 
 * Separators
 
