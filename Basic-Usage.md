@@ -14,7 +14,7 @@ If you would like to search specific pokemons, you can press `\` button(by defau
 
 ![img2.2](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.2_searching%20filters%20applied.png)
 
-* Localized searching
+## Localized searching
 
 When you're going to search a pokemon, you can enter either its English name or its localized name.
 
@@ -22,13 +22,13 @@ Searching parameters also support writing in this way, include prefixes and cont
 
 e.g., Lileep in French is Lilia, so if your in-game language is French, you can write either lileep or lilia to search it. But you can't use languages other than English and your selected language, e.g. if your in-game language is French and you write Lileep's Japanese name リリーラ in the search bar, it won't work.
 
-* Fuzzy searching
+## Fuzzy searching
 
 The searching system supports simple fuzzy searching. Now you can write any characters in the name of the pokemon that you would like to search, no matter if those chars are in your language or English.
 
 For searching parameters, you can write the prefix of the contents to search in a vague way. e.g., you can write `growth:`
 
-* Separators
+## Separators
 
 Use the separator `,` to separate multiple pokemon names while searching. Additionally, I've added `;` and separators in other languages like `、`,`，`,`；` for non-native English speakers.
 
@@ -36,7 +36,7 @@ Use the separator `,` to separate multiple pokemon names while searching. Additi
 
 ![img2.4](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.4_multiple%20keywords%20searching%20applied.png)
 
-* Filter modes
+## Filter modes
 
 Filters can be switched in two modes using the button below the search bar: AND mode, OR mode
 
@@ -44,7 +44,7 @@ Filters can be switched in two modes using the button below the search bar: AND 
 
 **OR mode** means that if any condition in the filter is satisfied, the searching result will be shown. It's the default mode.
 
-* Searching parameters
+## Searching parameters
 
 In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes. Specifically, a param in this format can easily work: `prefix:content`, just like how specs in commands including `/pokegive` and `/pokeedit` work, also you can write `：` instead of `:` if you don't use the half width `:` in your language. Params can go first so you don't need to firstly write pokemon names in the searching string. The relationship between multiple contents is in "OR" mode, use separators mentioned above to separate them.
 
