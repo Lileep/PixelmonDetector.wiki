@@ -18,7 +18,7 @@ If you would like to search specific pokemons, you can press `\` button(by defau
 
 When you're going to search a pokemon, you can enter either its English name or its localized name.
 
-Searching parameters also support writing in this way, include prefixes and contents of the searching string.
+Searching parameters also support writing in this way, include specs and contents of the searching string.
 
 e.g., Lileep in French is Lilia, so if your in-game language is French, you can write either lileep or lilia to search it. But you can't use languages other than English and your selected language, e.g. if your in-game language is French and you write Lileep's Japanese name リリーラ in the search bar, it won't work.
 
@@ -30,7 +30,7 @@ For searching parameters, you can write the prefix of the contents to search in 
 
 ## Separators
 
-Use the separator `,` to separate multiple pokemon names while searching. Additionally, I've added `;` and separators in other languages like `、`,`，`,`；` for non-native English speakers.
+Use the separator `,` to separate multiple pokemon names while searching. The contents of parameters can also be separated in this way. Additionally, I've added `;` and separators in other languages like `、`,`，`,`；` for non-native English speakers.
 
 ![img2.3](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.3_multiple%20keywords%20searching.png)
 
@@ -40,13 +40,17 @@ Use the separator `,` to separate multiple pokemon names while searching. Additi
 
 Filters can be switched in two modes using the button below the search bar: AND mode, OR mode
 
-**AND mode** means that if all conditions in the filter are satisfied, the searching result will be shown.
+* **AND mode** means that if all conditions in the filter are satisfied, the searching result will be shown.
 
-**OR mode** means that if any condition in the filter is satisfied, the searching result will be shown. It's the default mode.
+* **OR mode** means that if any condition in the filter is satisfied, the searching result will be shown. It's the default mode.
 
 ## Searching parameters
 
-In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes. Specifically, a param in this format can easily work: `prefix:content`, just like how specs in commands including `/pokegive` and `/pokeedit` work, also you can write `：` instead of `:` if you don't use the half width `:` in your language. Params can go first so you don't need to firstly write pokemon names in the searching string. The relationship between multiple contents is in "OR" mode, use separators mentioned above to separate them.
+In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes. Specifically, a param(spec) in this format can easily work:
+
+* `spec:content`
+
+Just like how specs in commands including `/pokegive` and `/pokeedit` work. Also you can write `：` instead of `:` if you don't usually use the half width `:` in your language. The order of params(specs) isn't very strict, so you don't need to write pokemon names first in the searching string. The relationship between multiple contents is in "OR" mode, use separators mentioned above to separate them.
 
 > **growth:** Search pokemons in one or more given size.
 > > aliases: **gr, grow**
@@ -67,7 +71,7 @@ In old versions, there're 4 filters that can search pokemons conditionally. The 
 
 ## Examples
 
-**Example 1**: Select **AND mode** and type `Pikachu,Raichu gr:ordinary,enormous gen:female` into the search bar, the detector will search all female Pikachu and Raichu in ordinary or enormous growth for you.
+**Example 1**: Select **AND mode** and type `Pikachu,Raichu gr:ordinary,enormous gen:female Pichu` into the search bar, the detector will search all female Pichu, Pikachu and Raichu in ordinary or enormous growth for you.
 
 **Example 2**: Select **OR mode** and type `tp:fi,d ev:sp f:s` into the search bar, the detector will search the following kinds of pokemons:
 1. Pokemons that have Fire(fire starts with `fi`) or Dark(dark starts with `d`) or Dragon(dragon also starts with `d`) as their type.
@@ -75,8 +79,6 @@ In old versions, there're 4 filters that can search pokemons conditionally. The 
 3. Pokemons that have form(palette) which start with `s` like spirit or strike form.
 
 All of the above strings can be replaced with their respective localized strings.
-
-***
 
 # Master switch
 
