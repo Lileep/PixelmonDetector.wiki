@@ -18,21 +18,13 @@ If you would like to search specific pokemons, you can press `\` button(by defau
 
 When you're going to search a pokemon, you can enter either its English name or its localized name.
 
+Searching parameters also support writing in this way, include prefixes and contents of the searching string.
+
 e.g., Lileep in French is Lilia, so if your in-game language is French, you can write either lileep or lilia to search it. But you can't use languages other than English and your selected language, e.g. if your in-game language is French and you write Lileep's Japanese name リリーラ in the search bar, it won't work.
 
 * Fuzzy searching
 
 The searching system supports simple fuzzy searching. Now you can write any characters in the name of the pokemon that you would like to search, no matter if those chars are in your language or English.
-
-* Searching parameters
-
-In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes.
-
-> growth: 
-> form/palette:
-> 
-
-In old versions, there're 4 filters that can search pokemons conditionally. The usage is exactly what it looks like.
 
 * Separators
 
@@ -49,6 +41,27 @@ Filters can be switched in two modes using the button below the search bar: AND 
 **AND mode** means that if all conditions in the filter are satisfied, the searching result will be shown.
 
 **OR mode** means that if any condition in the filter is satisfied, the searching result will be shown. It's the default mode.
+
+* Searching parameters
+
+In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes. The relationship between multiple contents is in "OR" mode, you can use separators mentioned above to separate them.
+
+> **growth:** Search pokemons in one or more given size.
+> > aliases: **gr, grow**
+
+> **form/palette:** Search pokemons in one or more given forms/palettes.
+> > aliases: **f, p, pl**
+
+> **gender:** Search pokemons in one or more given forms/palettes.
+> > aliases: **f, p, pl**
+
+> **type:** Search pokemons in one or more given forms/palettes.
+> > aliases: **f, p, pl**
+
+> **evgain:** Search pokemons in one or more given forms/palettes.
+> > aliases: **f, p, pl**
+
+In old versions, there're 4 filters that can search pokemons conditionally. The usage is exactly what it looks like.
 
 # Master switch
 
