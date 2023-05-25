@@ -67,7 +67,7 @@ Just like how specs in commands including `/pokegive` and `/pokeedit` work. Also
 > **evgain:** Search pokemons that offer one or more kind of given ev.
 > > aliases: **ev, gainev**
 
-In old versions, there're 4 filters that can search pokemons conditionally. The usage is exactly what it looks like.
+In old versions, there're 4 filters that can search pokemons conditionally. The usage is exactly what they look like.
 
 ## Examples
 
