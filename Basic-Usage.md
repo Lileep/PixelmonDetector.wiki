@@ -75,10 +75,20 @@ Here're several examples to help you better understand the usage of new version 
 
 **Example 1**: Select **AND mode** and type `Pikachu,Raichu gr:ordinary,enormous gen:female Pichu` into the search bar, the detector will search all female Pichu, Pikachu and Raichu in ordinary or enormous growth for you.
 
+![img2.5](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.5_example_1_searching.png)
+
+![img2.6](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.6_example_1_searching_applied.png)
+
+***
+
 **Example 2**: Select **OR mode** and type `tp:fi,d ev:sp f:s` into the search bar, the detector will search the following kinds of pokemons:
 1. Pokemons that have Fire(fire starts with `fi`) or Dark(dark starts with `d`) or Dragon(dragon also starts with `d`) as their type.
 2. Pokemons that offer special attack(`sp` is the prefix of spa and specialattack) or special defense(`sp` is also the prefix of spd and special defense) or speed(spe and speed also start with `sp`) ev after being defeated.
 3. Pokemons that have form(palette) which start with `s` like spirit or strike form.
+
+![img2.7](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.7_example_2_searching.png)
+
+![img2.8](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.8_example_2_searching_applied.png)
 
 All of the above strings can be replaced with their respective localized strings.
 
