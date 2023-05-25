@@ -71,6 +71,8 @@ In old versions, there're 4 filters that can search pokemons conditionally. The 
 
 ## Examples
 
+Here're several examples to help you better understand the usage of new version searching:
+
 **Example 1**: Select **AND mode** and type `Pikachu,Raichu gr:ordinary,enormous gen:female Pichu` into the search bar, the detector will search all female Pichu, Pikachu and Raichu in ordinary or enormous growth for you.
 
 **Example 2**: Select **OR mode** and type `tp:fi,d ev:sp f:s` into the search bar, the detector will search the following kinds of pokemons:
