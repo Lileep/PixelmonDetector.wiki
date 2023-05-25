@@ -18,7 +18,7 @@ If you would like to search specific pokemons, you can press `\` button(by defau
 
 When you're going to search a pokemon, you can enter either its English name or its localized name.
 
-Searching parameters also support writing in this way, include specs and contents of the searching string.
+Searching parameters also support writing in this way, include spec names and contents of the searching string.
 
 e.g., Lileep in French is Lilia, so if your in-game language is French, you can write either lileep or lilia to search it. But you can't use languages other than English and your selected language, e.g. if your in-game language is French and you write Lileep's Japanese name リリーラ in the search bar, it won't work.
 
@@ -26,7 +26,7 @@ e.g., Lileep in French is Lilia, so if your in-game language is French, you can 
 
 The searching system supports simple fuzzy searching. Now you can write any characters in the name of the pokemon that you would like to search, no matter if those chars are in your language or English.
 
-For searching parameters, you can write the prefix of the contents to search in a vague way. e.g., you can write `growth:`
+For searching parameters, you can write the **first few characters of contents** to search in a vague way. Examples can be found below.
 
 ## Separators
 
