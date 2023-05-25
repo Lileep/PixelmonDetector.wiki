@@ -15,7 +15,7 @@ This config is a bit harmful to servers since it performs like a free Ras's len,
 
 # Archived
 
-Configs below are removed in recent versions(>=1.2), but they might need to be explained, too.
+Configs below are removed in recent versions(>=1.2), but they might need some explanations, too.
 
 ## Searching
 ### formFilter `(list)`
