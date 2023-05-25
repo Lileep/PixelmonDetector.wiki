@@ -26,6 +26,8 @@ e.g., Lileep in French is Lilia, so if your in-game language is French, you can 
 
 The searching system supports simple fuzzy searching. Now you can write any characters in the name of the pokemon that you would like to search, no matter if those chars are in your language or English.
 
+For searching parameters, you can write the prefix of the contents to search in a vague way. e.g., you can write `growth:`
+
 * Separators
 
 Use the separator `,` to separate multiple pokemon names while searching. Additionally, I've added `;` and separators in other languages like `、`,`，`,`；` for non-native English speakers.
@@ -44,7 +46,7 @@ Filters can be switched in two modes using the button below the search bar: AND 
 
 * Searching parameters
 
-In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes. The relationship between multiple contents is in "OR" mode, you can use separators mentioned above to separate them.
+In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes like how you use commands including `/pokegive` and `/pokeedit`. The params can go first so you don't need to firstly write pokemon names in the searching string. The relationship between multiple contents is in "OR" mode, use separators mentioned above to separate them.
 
 > **growth:** Search pokemons in one or more given size.
 > > aliases: **gr, grow**
@@ -52,16 +54,25 @@ In more recent versions (>=1.2), you can write several kinds of parameters(specs
 > **form/palette:** Search pokemons in one or more given forms/palettes.
 > > aliases: **f, p, pl**
 
-> **gender:** Search pokemons in one or more given forms/palettes.
-> > aliases: **f, p, pl**
+> **gender:** Search pokemons in one or more given gender.
+> > aliases: **g, gen**
 
-> **type:** Search pokemons in one or more given forms/palettes.
-> > aliases: **f, p, pl**
+> **type:** Search pokemons in one or more given type.
+> > aliases: **t, tp**
 
-> **evgain:** Search pokemons in one or more given forms/palettes.
-> > aliases: **f, p, pl**
+> **evgain:** Search pokemons that offer one or more kind of given ev.
+> > aliases: **ev, gainev**
 
 In old versions, there're 4 filters that can search pokemons conditionally. The usage is exactly what it looks like.
+
+## Examples
+
+**Example 1**: Select **AND mode** and type `Pikachu,Raichu gr:ordinary,enormous gen:female` into the search bar, the detector will search all female Pikachu and Raichu in ordinary or enormous growth for you.
+
+**Example 2**: Select **OR mode** and type `tp:fi,d ev:sp f:s` into the search bar, the detector will search the following kinds of pokemons:
+1. Pokemons that have Fire(fire starts with `fi`) or Dark(dark starts with `d`) or Dragon(dragon also starts with `d`) as their type.
+2. Pokemons that offer 1 or more following ev: special attack(sp is the prefix of spa and specialattack), special defense(sp is also the prefix of spd and special defense), speed(spe and speed also start with sp).
+3. Pokemons that are in palette.
 
 # Master switch
 
