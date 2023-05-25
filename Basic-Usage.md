@@ -50,7 +50,7 @@ In more recent versions (>=1.2), you can write several kinds of parameters(specs
 
 * `spec:content`
 
-Just like how specs in commands including `/pokegive` and `/pokeedit` work. Also you can write `：` instead of `:` if you don't usually use the half width `:` in your language. The order of params(specs) isn't very strict, so you don't need to write pokemon names first in the searching string. The relationship between multiple contents is in "OR" mode, use separators mentioned above to separate them.
+Just like how specs in commands including `/pokegive` and `/pokeedit` work. Also you can write `：` instead of `:` if you don't usually use the half width `:` in your language. The order of params(specs) isn't very strict, so you don't need to write pokemon names first in the searching string. The relationship between each content is in "OR" mode, use separators mentioned above to separate them.
 
 > **growth:** Search pokemons in one or more given size.
 > > aliases: **gr, grow**
