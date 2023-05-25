@@ -13,8 +13,12 @@ This config is a bit harmful to servers since it performs like a free Ras's len,
 
 **If you're a server owner, think twice before setting this to `true`!**
 
-# Searching
-## formFilter `(list)`
+# Archived
+
+Configs below are removed in new versions(>=1.2), but they might need to be explained, too.
+
+## Searching
+### formFilter `(list)`
 
 Forms in this list can be selected as searching filters in the searching screen, using commas to separate. I added the most commonly used forms to this config.
 * Drowned world always spawns Drowned pokemons, so I didn't add Drowned form to the list.
