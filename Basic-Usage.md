@@ -46,7 +46,7 @@ Filters can be switched in two modes using the button below the search bar: AND 
 
 * Searching parameters
 
-In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes like how you use commands including `/pokegive` and `/pokeedit`. The params can go first so you don't need to firstly write pokemon names in the searching string. The relationship between multiple contents is in "OR" mode, use separators mentioned above to separate them.
+In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes. Specifically, a param in this format can easily work: `prefix:content`, just like how specs in commands including `/pokegive` and `/pokeedit` work, also you can write `：` instead of `:` if you don't use the half width `:` in your language. Params can go first so you don't need to firstly write pokemon names in the searching string. The relationship between multiple contents is in "OR" mode, use separators mentioned above to separate them.
 
 > **growth:** Search pokemons in one or more given size.
 > > aliases: **gr, grow**
@@ -71,8 +71,12 @@ In old versions, there're 4 filters that can search pokemons conditionally. The 
 
 **Example 2**: Select **OR mode** and type `tp:fi,d ev:sp f:s` into the search bar, the detector will search the following kinds of pokemons:
 1. Pokemons that have Fire(fire starts with `fi`) or Dark(dark starts with `d`) or Dragon(dragon also starts with `d`) as their type.
-2. Pokemons that offer 1 or more following ev: special attack(sp is the prefix of spa and specialattack), special defense(sp is also the prefix of spd and special defense), speed(spe and speed also start with sp).
-3. Pokemons that are in palette.
+2. Pokemons that offer special attack(`sp` is the prefix of spa and specialattack) or special defense(`sp` is also the prefix of spd and special defense) or speed(spe and speed also start with `sp`) ev after being defeated.
+3. Pokemons that have form(palette) which start with `s` like spirit or strike form.
+
+All of the above strings can be replaced with their respective localized strings.
+
+***
 
 # Master switch
 
