@@ -38,7 +38,7 @@ Use the separator `,` to separate multiple pokemon names while searching. The co
 
 ## Searching modes
 
-Relationships between all parameters(specs) can be switched in two modes using the button below the search bar: AND mode, OR mode
+Logic relationships between all parameters(specs) can be switched in two modes using the button below the search bar: AND mode, OR mode
 
 * **AND mode** means that if all conditions in the filter are satisfied, the searching result will be shown.
 
