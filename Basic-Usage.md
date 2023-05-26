@@ -36,9 +36,9 @@ Use the separator `,` to separate multiple pokemon names while searching. The co
 
 ![img2.4](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.4_multiple%20keywords%20searching%20applied.png)
 
-## Filter modes
+## Searching modes
 
-Filters can be switched in two modes using the button below the search bar: AND mode, OR mode
+Relationships between all specs can be switched in two modes using the button below the search bar: AND mode, OR mode
 
 * **AND mode** means that if all conditions in the filter are satisfied, the searching result will be shown.
 
