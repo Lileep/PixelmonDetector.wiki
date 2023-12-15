@@ -50,7 +50,30 @@ In more recent versions (>=1.2), you can write several kinds of parameters(specs
 
 * `spec:content`
 
-Just like how specs in commands including `/pokegive` and `/pokeedit` work. Also you can write `：` instead of `:` if you don't usually use the half width `:` in your language. The order of params(specs) isn't very strict, so you don't need to write pokemon names first in the searching string. The relationship between each content in one param adopts "OR" mode, use separators mentioned above to separate them.
+Just like how specs in commands including `/pokegive` and `/pokeedit` work. Also you can write `：` instead of `:` if you don't usually use the half width `:` in your language. The order of params(specs) isn't very strict, so you don't need to write pokemon names first in the searching string. The relationship between each content in one param adopts "OR" mode, use separators mentioned above to separate them. Followings are the specs:
+
+***
+
+This part of the specs requires the `allowPokemonKeyInfo` to be `true` in config before using. Although these specs can be freely used in client, you can't use it in any server unless that server also has Pixelmon Detector installed and the corresponding config is set to `true`.
+
+> **ability:** Search pokemons in one or more given abilities.
+> > aliases: **a, ab, abl**
+
+> **nature:** Search pokemons in one or more given natures.
+> > aliases: **n, na**
+
+> **iv:** Search pokemons that satisfies the specified ivs requirements.
+> > No aliases
+
+> > This spec is kind of special. Besides the two letters `iv`, you also need to specify a kind of stats that you want to query. The order of the stat and `iv` can be arbitrary. e.g., `ivatk` and `atkiv` all indicates the attack iv. Localized iv strings can also be written like this. You can even leave out the kind of stat to search for all stats.
+
+> > Additionally, the `:` part can be replaced with other math symbols to compare the iv of pokemons. In addition to `:`, `=`, and `==` all indicating exactly equality, you can also use simple addition, subtraction, and equality operators such as `>` or `<=` to filter ivs that meet your requirements. e.g., `ivspeed>=10` means to searching for pokemons with a speed iv of 10 or higher; `ivspa:31`, `ivspa=31` and `ivspa==31` means searching for pokemons with a special attack iv equal to 31; `iv>29` means that as long as a pokemon has any iv greater than 29, it can be searched.
+
+> > You can even write `iv>=0` to view all pokemons' ivs in a mess. (lol)
+
+***
+
+These specs don't have extra requirements.
 
 > **growth:** Search pokemons in one or more given size.
 > > aliases: **gr, grow**
@@ -65,7 +88,7 @@ Just like how specs in commands including `/pokegive` and `/pokeedit` work. Also
 > > aliases: **t, tp**
 
 > **evgain:** Search pokemons that offer one or more kind of given ev.
-> > aliases: **ev, gainev**
+> > aliases: **ev, evs, gainev**
 
 In old versions, there're 4 filters that can search pokemons conditionally. The usage is exactly what they look like.
 
