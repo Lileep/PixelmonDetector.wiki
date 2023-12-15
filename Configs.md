@@ -5,22 +5,22 @@ Following are configs that need special instructions. Other configs are as their
 # General
 ## allowRightClickInfo `(boolean)`
 
+**If you're a server owner, think twice before setting this to `true`!**
+
 Whether to allow right click to expose Pokemon details(ivs, nature, ability) like how Ras's lens do when players' hands are empty.
 
 This config is a bit harmful to servers since it performs like a free Ras's len, so its default value is `false`.
 * If a server does not have Pixelmon Detector installed, no players will be able to use this function, even if their client has this mod and the config is set to `true`.
 * But if a server has this mod installed and the config is set to `true`, all players can freely use this function regardless of whether they have Pixelmon Detector installed.
 
-**If you're a server owner, think twice before setting this to `true`!**
-
 ## allowPokemonKeyInfo `(boolean)`
+
+**If you're a server owner, think twice before setting this to `true`!**
 
 Whether to allow players to search the key information(ivs, nature, ability) of pokemons.
 
 Same as the previous one, this config is harmful to servers since it reduces the cost for players to gain exellent pokemons, so its default value is `false`.
 * To use this function in servers, both side must install Pixelmon Detector.
-
-**If you're a server owner, think twice before setting this to `true`!**
 
 # Archived
 
