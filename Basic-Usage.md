@@ -63,7 +63,7 @@ This part of the specs requires the `allowPokemonKeyInfo` to be `true` in config
 > > aliases: **n, na**
 
 > **iv:** Search pokemons that satisfies the specified ivs requirements.
-> > No aliases
+> > no aliases
 
 > > This spec is kind of special. Besides the two letters `iv`, you also need to specify a kind of stats that you want to query. The order of the stat and `iv` can be arbitrary. e.g., `ivatk` and `atkiv` all indicates the attack iv. Localized iv strings can also be written like this.
 
