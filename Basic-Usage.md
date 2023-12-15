@@ -69,7 +69,7 @@ This part of the specs requires the `allowPokemonKeyInfo` to be `true` in config
 
 > > Additionally, the `:` part can be replaced with other math symbols to compare the iv of pokemons. In addition to `:`, `=`, and `==` all indicating exactly equality, you can also use simple addition, subtraction, and equality operators such as `>` or `<=` to filter ivs that meet your requirements. e.g., `ivspeed>=10` means to searching for pokemons with a speed iv of 10 or higher; `ivspa:31`, `ivspa=31` and `ivspa==31` means searching for pokemons with a special attack iv equal to 31; `iv>29` means that as long as a pokemon has any iv greater than 29, it can be searched.
 
-> > Leave out the kind of stat to search for all stats. Like you can even write `iv>=0` to view all pokemons' ivs in a mess. (lol)
+> > Leave out the kind of stat to search for all stats. e.g., you can even write `iv>=0` to view all pokemons' ivs in a mess. (lol)
 
 ***
 
