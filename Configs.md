@@ -13,6 +13,15 @@ This config is a bit harmful to servers since it performs like a free Ras's len,
 
 **If you're a server owner, think twice before setting this to `true`!**
 
+## allowPokemonKeyInfo `(boolean)`
+
+Whether to allow players to search the key information(ivs, nature, ability) of pokemons.
+
+Same as the previous one, this config is harmful to servers since it reduces the cost for players to gain exellent pokemons, so its default value is `false`.
+* To use this function in servers, both side must install Pixelmon Detector.
+
+**If you're a server owner, think twice before setting this to `true`!**
+
 # Archived
 
 Configs below are removed in recent versions(>=1.2), but they might need some explanations, too.
