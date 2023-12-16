@@ -67,7 +67,7 @@ This part of the specs requires the `allowPokemonKeyInfo` to be `true` in config
 
 > > This spec is kind of special. Besides the two letters `iv`, you also need to specify a kind of stats that you want to query. The order of the stat type and `iv` can be arbitrary. e.g., `ivatk` and `atkiv` all indicates the attack iv. Localized iv strings can also be written like this.
 
-> > Additionally, the `:` part can be replaced with other math symbols to compare the ivs. In addition to `:`, `=`, and `==` all indicating exactly equality, you can also use simple addition, subtraction and equality operators such as `>` or `<=` to filter ivs that meet your requirements. e.g., `ivspeed>=10` means to searching for pokemons with a speed iv of 10 or higher; `ivspa:31`, `ivspa=31` and `ivspa==31` means searching for pokemons with a special attack iv equal to 31.
+> > Additionally, the `:` part can be replaced with other math symbols to compare the ivs. In addition to `:`, `=`, and `==` all indicating exactly equality, you can also use simple addition, subtraction and equality operators such as `>` or `<=` to filter ivs that meet your requirements. e.g., `ivspeed>=10` means to searching for pokemons with a speed iv of 10 or higher; `ivspa:31`, `ivspa=31` and `ivspa==31` mean searching for pokemons with a special attack iv equal to 31.
 
 > > Leave out the kind of stat to search for all stats. e.g., `iv>29` means that as long as a pokemon has any iv greater than 29, it can be searched; you can even write `iv>=0` to see all pokemons' ivs in a mess. (lol)
 
