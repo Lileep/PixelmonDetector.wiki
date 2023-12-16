@@ -73,7 +73,7 @@ This part of the specs requires the `allowPokemonKeyInfo` to be `true` in config
 
 ***
 
-These specs don't have extra requirements.
+This part of specs doesn't have extra requirements.
 
 > **growth:** Search pokemons in one or more given size.
 > > aliases: **gr, grow**
