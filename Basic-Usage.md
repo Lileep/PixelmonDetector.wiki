@@ -44,6 +44,16 @@ Logic relationships between all parameters(specs) can be switched in two modes u
 
 * **OR mode** means that if any condition in the filter is satisfied, the searching result will be shown. It's the default mode.
 
+## Pokedex searching
+
+In recent versions, searching for Pokedex has been introduced. Click the button, it'll switch the Pokedex searching mode bewteen OFF, Uncaught and Unseen
+ 
+* **OFF** means to close Pokedex searching
+
+* **Uncaught** means to search pokemons that haven't been caught by the user.
+
+* **Unseen** means to search pokemons that haven't been seen by the user.
+
 ## Searching parameters
 
 In more recent versions (>=1.2), you can write several kinds of parameters(specs) to search certain attributes. Specifically, a param(spec) in this format can easily work:
