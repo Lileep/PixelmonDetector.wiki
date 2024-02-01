@@ -30,13 +30,13 @@ For searching parameters, you can write the **first few characters of contents**
 
 ## Separators
 
-Use the separator `,` to separate multiple pokemon names while searching. The contents of parameters can also be separated in this way. Additionally, I've added `;` and separators in other languages like `、`,`，`,`；` for non-native English speakers.
+Use the separator `,` to separate multiple pokemon names while searching. The contents of parameters can also be separated in this way. Additionally, I've added `;` and separators in other languages like `、`,`，`,`；` for non-native English speakers. You can even use spaces(` `) to separate pokemon names.
 
 ![img2.3](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.3_multiple%20keywords%20searching.png)
 
 ![img2.4](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.4_multiple%20keywords%20searching%20applied.png)
 
-## Searching modes
+## Logic between conditions
 
 Logic relationships between all parameters(specs) can be switched in two modes using the button below the search bar: AND mode, OR mode
 
@@ -44,7 +44,7 @@ Logic relationships between all parameters(specs) can be switched in two modes u
 
 * **OR mode** means that if any condition in the filter is satisfied, the searching result will be shown. It's the default mode.
 
-## Pokedex searching
+## Pokedex search mode
 
 In recent versions, searching for Pokedex has been introduced. Click the button, it'll switch the Pokedex searching mode bewteen OFF, Uncaught and Unseen
  
@@ -53,6 +53,14 @@ In recent versions, searching for Pokedex has been introduced. Click the button,
 * **Uncaught** means to search pokemons that haven't been caught by the user.
 
 * **Unseen** means to search pokemons that haven't been seen by the user.
+
+Note: Pokedex searching is separated from other conditions, so it won't be effected by the logic modes above.
+
+e.g., if this mode is set to `Unseen`, then pokemons that is in black in your Pokedex will be searched.
+
+![img2.4.1](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.4.1_dex%20searching.png)
+
+![img2.4.2](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.4.2_dex%20searching%20applied.png)
 
 ## Searching parameters
 
@@ -106,7 +114,7 @@ In old versions, there're 4 filters that can search pokemons conditionally. The 
 
 Here're several examples to help you better understand the usage of new version searching:
 
-**Example 1**: Select **AND mode** and type `Pikachu,Raichu gr:ordinary,enormous gen:female Pichu` into the search bar, the detector will search all female Pichu, Pikachu and Raichu in ordinary or enormous growth for you.
+**Example 1**: Select **AND mode** and type `Pikachu,Raichu gr:ordinary,enormous gen:female Pichu iv>27` into the search bar, the detector will search all female Pichu, Pikachu and Raichu in ordinary or enormous growth which has one or more iv(s) greater than 27 for you.
 
 ![img2.5](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.5_example_1_searching.png)
 
@@ -114,10 +122,12 @@ Here're several examples to help you better understand the usage of new version 
 
 ***
 
-**Example 2**: Select **OR mode** and type `tp:fi,d ev:sp f:s` into the search bar, the detector will search the following kinds of pokemons:
+**Example 2**: Select **OR mode** and type `tp:fi,d ev:sp f:s n:adamant ab:SteamEngine` into the search bar, the detector will search all the following kinds of pokemons:
 1. Pokemons that have Fire(fire starts with `fi`) or Dark(dark starts with `d`) or Dragon(dragon also starts with `d`) as their type.
 2. Pokemons that offer special attack(`sp` is the prefix of spa and specialattack) or special defense(`sp` is also the prefix of spd and special defense) or speed(spe and speed also start with `sp`) ev after being defeated.
 3. Pokemons that have form(palette) which start with `s` like spirit or strike form.
+4. Pokemons that have adamant nature.
+5. Pokemons that have Steam Engine as their ability.
 
 ![img2.7](https://github.com/Lileep/PixelmonDetector/blob/main/tutorial_imgs/2.7_example_2_searching.png)
 
