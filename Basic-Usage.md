@@ -68,7 +68,7 @@ In more recent versions (>=1.2), you can write several kinds of parameters(specs
 
 * `spec:content`
 
-Just like how specs in commands including `/pokegive` and `/pokeedit` work. Also you can write `：` instead of `:` if you don't usually use the half width `:` in your language. The order of params(specs) isn't very strict, so you don't need to write pokemon names first in the searching string. The relationship between each content in one param adopts "OR" mode, use separators mentioned above to separate them. Followings are the specs:
+Just like how specs in commands including `/pokegive` and `/pokeedit` work. Also you can write full width `：` instead of `:` if you don't usually use the half width `:` in your language. The order of params(specs) isn't very strict, so you don't need to write pokemon names first in the searching string. The relationship between each content in one param adopts **"OR"** mode, use separators mentioned above to separate them. Followings are the specs:
 
 ***
 
