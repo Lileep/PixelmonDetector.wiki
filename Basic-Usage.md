@@ -77,6 +77,9 @@ This part of the specs requires the `allowPokemonKeyInfo` to be `true` in config
 > **ability:** Search pokemons in one or more given abilities.
 > > aliases: **a, ab, abl**
 
+> **hiddenability:** Search pokemons that have their hidden abilities.
+> > aliases: **ha**
+
 > **nature:** Search pokemons in one or more given natures.
 > > aliases: **n, na**
 
