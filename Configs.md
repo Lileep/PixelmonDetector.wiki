@@ -1,6 +1,6 @@
 Following are configs that need special instructions. Other configs are as their names and comments imply.
 
-**Note: As Forge has removed in-game config editing funtions in recent versions, it's recommend to edit the config before starting the game due to the special usage of configs in this mod. But you can also dynamically edit the client config via mods like [Configured](https://www.curseforge.com/minecraft/mc-mods/configured) and [Config Menus for Forge](https://www.curseforge.com/minecraft/mc-mods/config-menus-forge), I've made the Pixelmon Detector support this mod.**
+**Note: As Forge has removed in-game config editing funtions in recent versions, it's recommend to edit the config before starting the game due to the special usage of configs in this mod. But you can also dynamically edit the client config via mods like [Configured](https://www.curseforge.com/minecraft/mc-mods/configured) and [Config Menus for Forge](https://www.curseforge.com/minecraft/mc-mods/config-menus-forge), I've made the Pixelmon Detector support these mods.**
 
 # General
 ## allowRightClickInfo `(boolean)`
